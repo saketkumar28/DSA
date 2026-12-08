@@ -32,6 +32,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1207-unique-number-of-occurrences](https://github.com/saketkumar28/DSA/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/saketkumar28/DSA/tree/main/1299-replace-elements-with-greatest-element-on-right-side/) | Easy |
 | [1679-max-number-of-k-sum-pairs](https://github.com/saketkumar28/DSA/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
+| [2256-minimum-average-difference](https://github.com/saketkumar28/DSA/tree/main/2256-minimum-average-difference/) | Medium |
 | [2540-minimum-common-value](https://github.com/saketkumar28/DSA/tree/main/2540-minimum-common-value/) | Easy |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/saketkumar28/DSA/tree/main/3158-find-the-xor-of-numbers-which-appear-twice/) | Easy |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/saketkumar28/DSA/tree/main/3740-minimum-distance-between-three-equal-elements-i/) | Easy |
@@ -365,4 +366,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/saketkumar28/DSA/tree/main/1201-ugly-number-iii/) | Medium |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2256-minimum-average-difference](https://github.com/saketkumar28/DSA/tree/main/2256-minimum-average-difference/) | Medium |
 <!---LeetCode Topics End-->
