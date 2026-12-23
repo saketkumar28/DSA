@@ -51,6 +51,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0242-valid-anagram](https://github.com/saketkumar28/DSA/tree/main/0242-valid-anagram/) | Easy |
 | [1207-unique-number-of-occurrences](https://github.com/saketkumar28/DSA/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [1679-max-number-of-k-sum-pairs](https://github.com/saketkumar28/DSA/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
+| [2262-total-appeal-of-a-string](https://github.com/saketkumar28/DSA/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/saketkumar28/DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/saketkumar28/DSA/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2540-minimum-common-value](https://github.com/saketkumar28/DSA/tree/main/2540-minimum-common-value/) | Easy |
@@ -118,6 +119,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0509-fibonacci-number](https://github.com/saketkumar28/DSA/tree/main/0509-fibonacci-number/) | Easy |
 | [0788-rotated-digits](https://github.com/saketkumar28/DSA/tree/main/0788-rotated-digits/) | Medium |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/saketkumar28/DSA/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [2262-total-appeal-of-a-string](https://github.com/saketkumar28/DSA/tree/main/2262-total-appeal-of-a-string/) | Hard |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -169,6 +171,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1768-merge-strings-alternately](https://github.com/saketkumar28/DSA/tree/main/1768-merge-strings-alternately/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/saketkumar28/DSA/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/saketkumar28/DSA/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [2262-total-appeal-of-a-string](https://github.com/saketkumar28/DSA/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2301-match-substring-after-replacement](https://github.com/saketkumar28/DSA/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3884-first-matching-character-from-both-ends](https://github.com/saketkumar28/DSA/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Sliding Window
