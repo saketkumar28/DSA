@@ -74,6 +74,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1201-ugly-number-iii](https://github.com/saketkumar28/DSA/tree/main/1201-ugly-number-iii/) | Medium |
 | [1518-water-bottles](https://github.com/saketkumar28/DSA/tree/main/1518-water-bottles/) | Easy |
 | [3783-mirror-distance-of-an-integer](https://github.com/saketkumar28/DSA/tree/main/3783-mirror-distance-of-an-integer/) | Easy |
+| [3894-traffic-signal-color](https://github.com/saketkumar28/DSA/tree/main/3894-traffic-signal-color/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -178,6 +179,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2262-total-appeal-of-a-string](https://github.com/saketkumar28/DSA/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2301-match-substring-after-replacement](https://github.com/saketkumar28/DSA/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3884-first-matching-character-from-both-ends](https://github.com/saketkumar28/DSA/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/saketkumar28/DSA/tree/main/3894-traffic-signal-color/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -203,6 +205,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1518-water-bottles](https://github.com/saketkumar28/DSA/tree/main/1518-water-bottles/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/saketkumar28/DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/saketkumar28/DSA/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/saketkumar28/DSA/tree/main/3894-traffic-signal-color/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
