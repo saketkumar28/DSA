@@ -195,6 +195,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0074-search-a-2d-matrix](https://github.com/saketkumar28/DSA/tree/main/0074-search-a-2d-matrix/) | Medium |
+| [0278-first-bad-version](https://github.com/saketkumar28/DSA/tree/main/0278-first-bad-version/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/saketkumar28/DSA/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0493-reverse-pairs](https://github.com/saketkumar28/DSA/tree/main/0493-reverse-pairs/) | Hard |
 | [1201-ugly-number-iii](https://github.com/saketkumar28/DSA/tree/main/1201-ugly-number-iii/) | Medium |
@@ -396,4 +397,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/saketkumar28/DSA/tree/main/0319-bulb-switcher/) | Medium |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/saketkumar28/DSA/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
